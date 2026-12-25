@@ -28,6 +28,10 @@ docker build -t react-prep . && docker run -p 8080:80 react-prep
 
 Also: route-level code splitting, Error Boundary per route, Context (theme/auth) with memoised values, dark mode, Dockerfile (multi-stage + nginx SPA fallback) and a GitHub Actions CI workflow.
 
+## Architecture Notes
+
+See [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) for full architecture notes, Mermaid diagrams (component tree, state strategy, WebSocket data flow, auth flow, CI/CD), trade-offs, and testing strategy.
+
 ## Project structure
 
 ```
